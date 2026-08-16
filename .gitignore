@@ -1,0 +1,6 @@
+# stray root-level installs (the real app lives in frontend/)
+/node_modules
+/package.json
+/package-lock.json
+
+.DS_Store
